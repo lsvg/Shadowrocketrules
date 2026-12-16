@@ -1,48 +1,24 @@
+# NAME: Web3 Wallet
+# 用途：钱包和换币服务
+# 策略：日本节点
 # OKX Wallet
 DOMAIN-SUFFIX,okxweb3.com
 DOMAIN-SUFFIX,okxwallet.com
 DOMAIN-SUFFIX,okxwallet.io
-DOMAIN-SUFFIX,okxwallet.org
-DOMAIN-SUFFIX,okxwalletapp.com
-DOMAIN-SUFFIX,okxwalletapp.io
-DOMAIN-SUFFIX,okxwalletapp.org
 DOMAIN-SUFFIX,okxwallets.com
 DOMAIN-SUFFIX,okxwallets.io
-DOMAIN-SUFFIX,okxwallets.org
-DOMAIN-SUFFIX,okxweb3wallet.com
-DOMAIN-SUFFIX,okxweb3wallet.org
 DOMAIN-SUFFIX,okxweb3wallet.io
-DOMAIN-SUFFIX,okxwalletweb3.com
-DOMAIN-SUFFIX,okxwalletweb3.org
-DOMAIN-SUFFIX,okxwalletweb3.io
-DOMAIN-SUFFIX,okxwalletapi.com
-DOMAIN-SUFFIX,okxwalletapi.org
-DOMAIN-SUFFIX,okxwalletapi.io
-DOMAIN-SUFFIX,okxwalletcdn.com
-DOMAIN-SUFFIX,okxwalletcdn.org
-DOMAIN-SUFFIX,okxwalletcdn.io
 # TronLink Wallet
 DOMAIN-SUFFIX,tronlink.org
 DOMAIN-SUFFIX,tronlinkpro.org
 DOMAIN-SUFFIX,tronlink.io
 DOMAIN-SUFFIX,tron.network
 DOMAIN-SUFFIX,tronlinkwallet.org
-DOMAIN-SUFFIX,tronlinkwallet.io
 DOMAIN-SUFFIX,tronlinkwallet.com
 DOMAIN-SUFFIX,tronlink.app
-DOMAIN-SUFFIX,tronlinkpro.app
 DOMAIN-SUFFIX,tronlink-wallet.org
 DOMAIN-SUFFIX,tronlink-wallet.com
-DOMAIN-SUFFIX,tronlink-wallet.io
-DOMAIN-SUFFIX,tronlinkapi.org
-DOMAIN-SUFFIX,tronlinkapi.io
-DOMAIN-SUFFIX,tronlinkapi.com
-DOMAIN-SUFFIX,tronlinkcdn.org
-DOMAIN-SUFFIX,tronlinkcdn.io
-DOMAIN-SUFFIX,tronlinkcdn.com
 DOMAIN-SUFFIX,tronlinkscan.org
-DOMAIN-SUFFIX,tronlinkscan.io
-DOMAIN-SUFFIX,tronlinkscan.com
 DOMAIN-SUFFIX,justlend.org
 DOMAIN-SUFFIX,justswap.org
 DOMAIN-SUFFIX,sun.io
@@ -64,12 +40,9 @@ DOMAIN-SUFFIX,trust-wallet.org
 # Cake Wallet
 DOMAIN-SUFFIX,cakewallet.com
 DOMAIN-SUFFIX,cakewallet.io
-DOMAIN-SUFFIX,cakewalletapp.com
-DOMAIN-SUFFIX,cake-wallet.io
 DOMAIN-SUFFIX,cake-wallet.com
 DOMAIN-SUFFIX,monerujo.io
 DOMAIN-SUFFIX,cakepay.com
-DOMAIN-SUFFIX,cakechanger.com
 DOMAIN-SUFFIX,cakedefi.com
 DOMAIN-SUFFIX,monero.com
 DOMAIN-SUFFIX,xmr.to
@@ -84,14 +57,3 @@ DOMAIN-KEYWORD,cakewallet
 DOMAIN-KEYWORD,cake-wallet
 DOMAIN-KEYWORD,monero
 DOMAIN-KEYWORD,xmr
-DOMAIN-SUFFIX,node.moneroworld.com
-DOMAIN-SUFFIX,node.xmr.to
-DOMAIN-SUFFIX,node.cakewallet.com
-DOMAIN-SUFFIX,api.cakewallet.com
-DOMAIN-SUFFIX,api.changenow.io
-DOMAIN-SUFFIX,api.godex.io
-DOMAIN-SUFFIX,api.morphtoken.com
-DOMAIN-SUFFIX,api.sideshift.ai
-DOMAIN-SUFFIX,api.simpleswap.io
-DOMAIN-SUFFIX,api.trocador.app
-DOMAIN-SUFFIX,api.exolix.com

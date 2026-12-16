@@ -1,0 +1,58 @@
+# Shadowrocket Rules
+
+小火箭（Shadowrocket）的配置和分类规则集（rule set）。
+
+## 配置
+
+| 文件 | 用在哪 | 没匹配到的 |
+|---|---|---|
+| [DNS_zz_lazy_group_CN.conf](DNS_zz_lazy_group_CN.conf) | 大陆 | 代理 |
+| [DNS_zz_lazy_group_CNW.conf](DNS_zz_lazy_group_CNW.conf) | 大陆（简版） | 代理 |
+| [DNS_zz_lazy_group_HK.conf](DNS_zz_lazy_group_HK.conf) | 香港 | 直连 |
+
+## 分类规则集
+
+一个文件只放一类，按要走的节点分类。
+
+| 规则集 | 内容 | 策略 | CN 配置 | HK 配置 |
+|---|---|---|---|---|
+| [CustomDirect](CustomDirect.list) | 要直连的网站 | DIRECT | 已写入 | 不需要 |
+| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK Proxy | 已写入 | 不需要 |
+| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | USwest | 已写入 | 已写入 |
+| [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 |
+| [AppleAI](AppleAI.list) | Apple 智能、Siri | USwest | 已写入 | 不需要 |
+| [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | App 里配 |
+| [EUProxy](EUProxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 |
+| [Web3Exchange](Web3Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | App 里配 |
+| [Web3US](Web3US.list) | Coinbase、Kraken | US_Home | App 里配 | App 里配 |
+| [Web3Wallet](Web3Wallet.list) | 钱包、换币 | 日本节点 | App 里配 | App 里配 |
+
+每个文件开头都写了 NAME、用途和策略。
+
+## 在小火箭里加规则集
+
+1. 配置 → 点配置右边的 ⓘ → 规则 → 右上角 ➕
+2. 类型选 `RULE-SET`
+3. 粘贴链接：`https://raw.githubusercontent.com/lsvg/Shadowrocketrules/refs/heads/main/<文件名>.list`
+4. 选上表里的策略，保存
+5. 规则从上往下匹配。`AppleAI` 要放在所有 Apple 规则前面。
+
+## 加规则的约定
+
+- 写法：`DOMAIN-SUFFIX,example.com`，一行一条。
+- IP 规则必须加 `no-resolve`，不然会触发本地 DNS 查询，造成 DNS 泄漏。
+- 新加一类：新建一个 `.list`，开头写 NAME、用途、策略，再在上表加一行。
+
+## 防 DNS 泄漏
+
+- 只用加密 DNS（DoH），备用 DNS 也是加密的。
+- 走代理的网站，由代理服务器去解析。
+- `hijack-dns` 接管写死 `8.8.8.8` 等 DNS 的 App。
+- `stun-response-ip` 防止网页通过 WebRTC 看到真实 IP。
+
+酒店、机场 Wi-Fi 要先登录时，先关小火箭，登录后再开。
+
+## 检查
+
+- Apple 地区：Safari 打开 [这个页面](https://gspe1-ssl.ls.apple.com/pep/gcc)，显示 `US` 就对了。
+- DNS 泄漏：打开 [browserleaks.com/dns](https://browserleaks.com/dns)，不应看到本地运营商的 DNS。

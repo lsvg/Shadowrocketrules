@@ -1,6 +1,7 @@
 # NAME: US Proxy
-###
-#Bank of America
+# 用途：要美国 IP 的银行、物流、通信、交易所
+# 策略：USwest（美西节点）
+# Bank of America
 DOMAIN-SUFFIX,bankofamerica.com
 DOMAIN-SUFFIX,bofa.com
 DOMAIN-SUFFIX,bac-assets.com
@@ -8,7 +9,7 @@ DOMAIN-SUFFIX,merrilledge.com
 DOMAIN-SUFFIX,ml.com
 DOMAIN-SUFFIX,merrilllynch.com
 DOMAIN-SUFFIX,tt.omtrdc.net
-#Chase
+# Chase
 DOMAIN-SUFFIX,chase.com
 DOMAIN-SUFFIX,jpmorgan.com
 DOMAIN-SUFFIX,jpmorganchase.com
@@ -18,8 +19,6 @@ DOMAIN-SUFFIX,chaseonline.com
 DOMAIN-SUFFIX,chase.io
 DOMAIN-SUFFIX,chasepayment.com
 DOMAIN-SUFFIX,chasepaymentech.com
-DOMAIN-SUFFIX,chasestatic.com
-DOMAIN-SUFFIX,chase-content.com
 DOMAIN-SUFFIX,chasecdn.com
 DOMAIN-SUFFIX,chasebonus.com
 DOMAIN-SUFFIX,chaseoffers.com
@@ -27,9 +26,9 @@ DOMAIN-SUFFIX,chasedigital.com
 DOMAIN-SUFFIX,chaseauto.com
 DOMAIN-SUFFIX,chasebusiness.com
 DOMAIN-SUFFIX,chasecareers.com
-# Fedex
+# FedEx
 DOMAIN-SUFFIX,fedex.com
-# xfinity
+# Xfinity
 DOMAIN-SUFFIX,xfinity.com
 # Tello
 DOMAIN-SUFFIX,tello.com
@@ -44,8 +43,5 @@ DOMAIN-SUFFIX,fmr.com
 # Capital One
 DOMAIN-SUFFIX,capitalone.com
 DOMAIN-SUFFIX,capitalone360.com
-DOMAIN-SUFFIX,capitaloneapi.com
-DOMAIN-SUFFIX,capitalonecdn.com
-DOMAIN-SUFFIX,c1static.com
 # Gemini Exchange
 DOMAIN-SUFFIX,gemini.com

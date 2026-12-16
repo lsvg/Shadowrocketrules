@@ -1,3 +1,6 @@
+# NAME: CN Proxy
+# 用途：人在境外时，要回国访问的服务
+# 策略：CN_Home（回国）
 # Tesla CN
 DOMAIN-SUFFIX,tesla.cn
 # QQ 音乐相关域名
@@ -7,7 +10,6 @@ DOMAIN-SUFFIX,music.qq.com
 DOMAIN-SUFFIX,imgcache.qq.com
 DOMAIN-SUFFIX,aqqmusic.tc.qq.com
 DOMAIN-SUFFIX,streamoc.music.tc.qq.com
-DOMAIN-SUFFIX,isure.stream.qqmusic.qq.com
 DOMAIN-SUFFIX,amobile.music.tc.qq.com
 # 腾讯相关 IP 地址段（加 no-resolve）
 IP-CIDR,183.3.0.0/16,no-resolve

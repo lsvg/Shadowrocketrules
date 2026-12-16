@@ -1,13 +1,10 @@
-## US Home Proxy
+# NAME: US Home
+# 用途：要美国家宽 IP 的服务
+# 策略：US_Home（美国家宽）
 # Talkatone - VoIP
 DOMAIN-SUFFIX,talkatone.com
-DOMAIN-SUFFIX,api.talkatone.com
-DOMAIN-SUFFIX,static.talkatone.com
-DOMAIN-SUFFIX,cdn.talkatone.com
-DOMAIN-SUFFIX,talkatone.net
 DOMAIN-SUFFIX,talkatoneapp.com
-DOMAIN-SUFFIX,talkatoneads.com
 # USCIS
 DOMAIN-SUFFIX,uscis.gov
-# Truth Social Rule Set
+# Truth Social
 DOMAIN-SUFFIX,truthsocial.com

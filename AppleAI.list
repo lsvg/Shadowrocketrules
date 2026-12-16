@@ -1,0 +1,14 @@
+# NAME: Apple AI
+# 用途：Apple 智能和 Siri 的云端请求，以及苹果的地区检测
+# 策略：美国节点。要放在 Apple 规则前面
+# Siri
+DOMAIN,guzzoni.apple.com
+# Siri 建议、查询
+DOMAIN-SUFFIX,smoot.apple.com
+# 苹果按 IP 判断国家
+DOMAIN,gspe1-ssl.ls.apple.com
+# 私有云计算（Private Cloud Compute）的中继
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
