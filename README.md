@@ -20,7 +20,7 @@
 | [HK_Proxy](HK_Proxy.list) | 香港银行 | HK Proxy | 已写入 | 不需要 |
 | [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | USwest | 已写入 | 已写入 |
 | [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 |
-| [AppleAI](AppleAI.list) | Apple 智能、Siri | AppleAI（美国） | 已写入 | 不需要 |
+| [AppleAI](AppleAI.list) | Apple 智能、Siri | USwest | 已写入 | 不需要 |
 | [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | App 里配 |
 | [EUProxy](EUProxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 |
 | [Web3Exchange](Web3Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | App 里配 |
@@ -35,7 +35,7 @@
 2. 类型选 `RULE-SET`
 3. 粘贴链接：`https://raw.githubusercontent.com/lsvg/Shadowrocketrules/refs/heads/main/<文件名>.list`
 4. 选上表里的策略，保存
-5. 规则从上往下匹配。`AppleAI` 要放在 Apple 规则前面。
+5. 规则从上往下匹配。`AppleAI` 要放在所有 Apple 规则前面。
 
 ## 加规则的约定
 
