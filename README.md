@@ -54,5 +54,10 @@
 
 ## 检查
 
-- Apple 地区：Safari 打开 [这个页面](https://gspe1-ssl.ls.apple.com/pep/gcc)，显示 `US` 就对了。
-- DNS 泄漏：打开 [browserleaks.com/dns](https://browserleaks.com/dns)，不应看到本地运营商的 DNS。
+先打开小火箭，再用 Safari 打开下面的页面：
+
+- Apple 地区：在大陆时打开 [这个页面](https://gspe1-ssl.ls.apple.com/pep/gcc)，显示 `US` 就对了。
+- DNS 泄漏：打开 [browserleaks.com/dns](https://browserleaks.com/dns)。在大陆，不应看到阿里、腾讯或运营商的 DNS。在香港，应该只看到 Cloudflare 和 Google。
+- WebRTC 泄漏：打开 [browserleaks.com/webrtc](https://browserleaks.com/webrtc)。公网 IP 应该是 `1.1.1.1` 或节点的 IP，不应是你自己的 IP。
+
+网页或 App 通话连不上时，先删掉配置里 `stun-response-ip` 那两行试试。
