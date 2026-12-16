@@ -1,3 +1,6 @@
+# NAME: Web3 Exchange
+# 用途：交易所（OKX、币安）和去中心化交易所
+# 策略：日本节点
 # OKX Exchange
 DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,okex.com
@@ -14,29 +17,20 @@ DOMAIN-SUFFIX,okgroup.cc
 DOMAIN-SUFFIX,okx-dns.com
 DOMAIN-SUFFIX,okx-dns1.com
 DOMAIN-SUFFIX,okx-dns2.com
-DOMAIN-SUFFIX,okx-dns3.com
 DOMAIN-SUFFIX,okxcn.com
 DOMAIN-SUFFIX,okxs.com
-DOMAIN-SUFFIX,okexapp.com
-DOMAIN-SUFFIX,okximg.com
 DOMAIN-SUFFIX,okxcdn.com
-DOMAIN-SUFFIX,okxcorp.com
 DOMAIN-SUFFIX,okxglobal.com
-DOMAIN-SUFFIX,okxapps.com
 DOMAIN-SUFFIX,okxdefi.com
 DOMAIN-SUFFIX,okxnft.com
-DOMAIN-SUFFIX,okxstaking.com
 DOMAIN-SUFFIX,okxapi.com
 DOMAIN-SUFFIX,okxsupport.com
-DOMAIN-SUFFIX,okxcustomerservice.com
 DOMAIN-SUFFIX,okxlabs.com
 DOMAIN-SUFFIX,okxventures.com
 DOMAIN-SUFFIX,okminer.com
 DOMAIN-SUFFIX,okxmining.com
 DOMAIN-SUFFIX,okxpool.com
 DOMAIN-SUFFIX,okxfutures.com
-DOMAIN-SUFFIX,okxoptions.com
-DOMAIN-SUFFIX,okxmargin.com
 DOMAIN-SUFFIX,okxswap.com
 DOMAIN-SUFFIX,okxdex.com
 # Binance Exchange
@@ -55,10 +49,8 @@ DOMAIN-SUFFIX,binance.charity
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
 DOMAIN-SUFFIX,bntrace.com
-DOMAIN-SUFFIX,bnappzh.com
 DOMAIN-SUFFIX,binance-wallet.com
 DOMAIN-SUFFIX,binanceconnect.com
-DOMAIN-SUFFIX,binancefoundation.org
 DOMAIN-SUFFIX,binancecapital.com
 DOMAIN-SUFFIX,binancelabs.com
 DOMAIN-SUFFIX,binanceinfo.com
@@ -66,24 +58,14 @@ DOMAIN-SUFFIX,binancedex.com
 DOMAIN-SUFFIX,bnbdomain.com
 DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,appsflayer.com
-DOMAIN-SUFFIX,bnappzh.co
 DOMAIN-SUFFIX,binance.im
 DOMAIN-SUFFIX,binancefin.com
-DOMAIN-SUFFIX,binance-mkm.com
 DOMAIN-SUFFIX,binancepay.com
-DOMAIN-SUFFIX,binancecodecamp.com
-DOMAIN-SUFFIX,binance-eth2.com
 DOMAIN-SUFFIX,binanceclaim.com
 DOMAIN-SUFFIX,binanceafrica.com
-DOMAIN-SUFFIX,binancedex.org
 DOMAIN-SUFFIX,binanceops.com
-DOMAIN-SUFFIX,binancesfp.com
-DOMAIN-SUFFIX,binancecustomerservice.com
 DOMAIN-SUFFIX,binanceairdrop.com
-DOMAIN-SUFFIX,binanceserver.com
 DOMAIN-SUFFIX,binancesupport.com
-DOMAIN-SUFFIX,binancesupportdesk.com
-DOMAIN-SUFFIX,binanceusdtrewards.com
 DOMAIN-SUFFIX,bscscan.com
 DOMAIN-SUFFIX,bscscan.io
 # Decentralized Exchanges (DEX)
@@ -102,7 +84,6 @@ DOMAIN-SUFFIX,mdex.com
 DOMAIN-SUFFIX,mdex.co
 DOMAIN-SUFFIX,quickswap.exchange
 DOMAIN-SUFFIX,spookyswap.finance
-DOMAIN-SUFFIX,trader.joe
 DOMAIN-SUFFIX,raydium.io
 DOMAIN-SUFFIX,serum-academy.com
 DOMAIN-SUFFIX,osmosis.zone

@@ -1,19 +1,15 @@
-# NAME: Custom EUProxy
-#
-# N26 Bank Rule List 
+# NAME: EU Proxy
+# 用途：要欧洲 IP 的银行和交易所
+# 策略：欧洲节点
+# N26 Bank
 DOMAIN-SUFFIX,n26.com
 DOMAIN-SUFFIX,n26.de
 DOMAIN-SUFFIX,n26.eu
 DOMAIN-SUFFIX,n26.com.br
 DOMAIN-SUFFIX,n26.co.uk
 DOMAIN-SUFFIX,n26bank.com
-DOMAIN-SUFFIX,n26-prod.net
 DOMAIN-SUFFIX,tech26.de
-DOMAIN-SUFFIX,tech26.eu
-DOMAIN-SUFFIX,n26static.com
-DOMAIN-SUFFIX,n26-assets.com
-DOMAIN-SUFFIX,n26-api.com
-# iFAST Global Bank Rule List
+# iFAST Global Bank
 DOMAIN-SUFFIX,ifastgb.com
 DOMAIN-SUFFIX,ifastfinancial.com
 DOMAIN-SUFFIX,ifastnetwork.com
@@ -22,9 +18,7 @@ DOMAIN-SUFFIX,ifastglobal.com
 DOMAIN-SUFFIX,ifastcorp.com
 DOMAIN-SUFFIX,ifastps.com
 DOMAIN-SUFFIX,ifastbank.com
-DOMAIN-SUFFIX,ifast-global.com
 DOMAIN-SUFFIX,ifastglobalbank.com
-DOMAIN-SUFFIX,ifastglobalmarkets.com
 DOMAIN-SUFFIX,fsmone.com
 DOMAIN-SUFFIX,bondsupermart.com
 # Bybit
@@ -34,8 +28,3 @@ DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bytick.com
 DOMAIN-SUFFIX,bybitexchange.com
-DOMAIN-SUFFIX,bybitcdn.com
-DOMAIN-SUFFIX,bybitstatic.com
-DOMAIN-SUFFIX,bybit-assets.com
-DOMAIN-SUFFIX,bybitws.com
-DOMAIN-SUFFIX,bybitstream.com

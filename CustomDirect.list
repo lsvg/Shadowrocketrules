@@ -1,4 +1,6 @@
 # NAME: Custom Direct
+# 用途：要直连的网站
+# 策略：DIRECT
 DOMAIN-SUFFIX,airpremia.com
 DOMAIN-SUFFIX,bendibao.com
 DOMAIN-SUFFIX,ngarihealth.com

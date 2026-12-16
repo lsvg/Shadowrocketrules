@@ -1,4 +1,5 @@
 # NAME: HK Proxy
-###
-#HSBC HK reward+
+# 用途：要香港 IP 的服务
+# 策略：HK Proxy（香港节点）
+# HSBC HK reward+
 DOMAIN-SUFFIX,hsbc.com.hk
