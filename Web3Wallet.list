@@ -37,6 +37,11 @@ DOMAIN-SUFFIX,trust-wallet.app
 DOMAIN-SUFFIX,trust-wallet.io
 DOMAIN-SUFFIX,trust-wallet.net
 DOMAIN-SUFFIX,trust-wallet.org
+# MetaMask（含 Infura：MetaMask 默认连的区块链接口；Codefi：换币和 Gas 接口）
+DOMAIN-SUFFIX,metamask.io
+DOMAIN-SUFFIX,metamask.app.link
+DOMAIN-SUFFIX,infura.io
+DOMAIN-SUFFIX,codefi.network
 # Cake Wallet
 DOMAIN-SUFFIX,cakewallet.com
 DOMAIN-SUFFIX,cakewallet.io
