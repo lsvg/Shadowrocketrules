@@ -78,3 +78,12 @@ IP-CIDR,23.211.15.99/32,no-resolve
 IP-CIDR,23.40.241.251/32,no-resolve
 IP-CIDR,23.40.242.10/32,no-resolve
 IP-CIDR,23.53.32.88/32,no-resolve
+# MetaMask（含 Infura：MetaMask 默认连的区块链接口；Codefi：换币和 Gas 接口）
+# 注意：这几个域名在大陆被墙，走 CN_Home 时家里网络要能翻墙
+DOMAIN-SUFFIX,metamask.io
+DOMAIN-SUFFIX,metamask.app.link
+DOMAIN-SUFFIX,infura.io
+DOMAIN-SUFFIX,codefi.network
+# Trust Wallet（Web3Wallet.list 里也有；两个都配时，排在前面的生效）
+# 注意：trustwallet.com 在大陆被墙，走 CN_Home 时家里网络要能翻墙
+DOMAIN-SUFFIX,trustwallet.com
