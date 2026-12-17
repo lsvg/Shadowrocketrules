@@ -57,7 +57,19 @@
 先打开小火箭，再用 Safari 打开下面的页面：
 
 - Apple 地区：在大陆时打开 [这个页面](https://gspe1-ssl.ls.apple.com/pep/gcc)，显示 `US` 就对了。
-- DNS 泄漏：打开 [browserleaks.com/dns](https://browserleaks.com/dns)。在大陆，不应看到阿里、腾讯或运营商的 DNS。在香港，应该只看到 Cloudflare 和 Google。
-- WebRTC 泄漏：打开 [browserleaks.com/webrtc](https://browserleaks.com/webrtc)。公网 IP 应该是 `1.1.1.1` 或节点的 IP，不应是你自己的 IP。
+- DNS 和 WebRTC 泄漏：打开 [ipleak.net](https://ipleak.net)，一个页面就能看两项。
+  - 在大陆：最上面的 IP 应该是节点的 IP。DNS 一栏不应有阿里、腾讯或运营商。
+  - 在香港：DNS 一栏应该只有 Cloudflare 和 Google。
+  - WebRTC 一栏应该是 `1.1.1.1` 或空的，不应是你自己的 IP。
+
+不要用 browserleaks.com 测：它在国内列表里，在大陆会直连，测出来不准。
 
 网页或 App 通话连不上时，先删掉配置里 `stun-response-ip` 那两行试试。
+
+## 上游规则
+
+配置里的 Apple、Google、Global、Telegram、China 等大列表，来自 [SynlenceRule](https://github.com/SynlenceLab/SynlenceRule)，每天自动更新。
+
+链接格式：`https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/<名字>/<名字>.list`
+
+以前用的 blackmatrix7 已在 2026-11-28 归档，不再更新。App 里自己加的 blackmatrix7 链接，也换成上面的格式。
