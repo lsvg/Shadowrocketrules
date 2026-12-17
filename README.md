@@ -17,10 +17,10 @@
 | 规则集 | 内容 | 策略 | CN 配置 | HK 配置 |
 |---|---|---|---|---|
 | [CustomDirect](CustomDirect.list) | 要直连的网站 | DIRECT | 已写入 | 不需要 |
-| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK Proxy | 已写入 | 不需要 |
-| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | USwest | 已写入 | 已写入 |
+| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK_Proxy | 已写入 | 不需要 |
+| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | US_west | 已写入 | 已写入 |
 | [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 |
-| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | USwest | 已写入 | 不需要 |
+| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | US_west | 已写入 | 不需要 |
 | [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | App 里配 |
 | [EU_Proxy](EU_Proxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 |
 | [Web3_Exchange](Web3_Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | App 里配 |
