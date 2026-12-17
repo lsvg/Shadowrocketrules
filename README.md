@@ -6,9 +6,9 @@
 
 | 文件 | 用在哪 | 没匹配到的 |
 |---|---|---|
-| [DNS_zz_lazy_group_CN.conf](DNS_zz_lazy_group_CN.conf) | 大陆 | 代理 |
-| [DNS_zz_lazy_group_CNW.conf](DNS_zz_lazy_group_CNW.conf) | 大陆（简版） | 代理 |
-| [DNS_zz_lazy_group_HK.conf](DNS_zz_lazy_group_HK.conf) | 香港 | 直连 |
+| [DNS_CN.conf](DNS_CN.conf) | 大陆 | 代理 |
+| [DNS_CNW.conf](DNS_CNW.conf) | 大陆（简版） | 代理 |
+| [DNS_HK.conf](DNS_HK.conf) | 香港 | 直连 |
 
 ## 分类规则集
 
@@ -20,12 +20,12 @@
 | [HK_Proxy](HK_Proxy.list) | 香港银行 | HK Proxy | 已写入 | 不需要 |
 | [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | USwest | 已写入 | 已写入 |
 | [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 |
-| [AppleAI](AppleAI.list) | Apple 智能、Siri | USwest | 已写入 | 不需要 |
+| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | USwest | 已写入 | 不需要 |
 | [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | App 里配 |
-| [EUProxy](EUProxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 |
-| [Web3Exchange](Web3Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | App 里配 |
-| [Web3US](Web3US.list) | Coinbase、Kraken | US_Home | App 里配 | App 里配 |
-| [Web3Wallet](Web3Wallet.list) | 钱包、换币 | 日本节点 | App 里配 | App 里配 |
+| [EU_Proxy](EU_Proxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 |
+| [Web3_Exchange](Web3_Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | App 里配 |
+| [Web3_US](Web3_US.list) | Coinbase、Kraken | US_Home | App 里配 | App 里配 |
+| [Web3_Wallet](Web3_Wallet.list) | 钱包、换币、MetaMask | 日本节点 | App 里配 | App 里配 |
 
 每个文件开头都写了 NAME、用途和策略。
 
@@ -35,7 +35,7 @@
 2. 类型选 `RULE-SET`
 3. 粘贴链接：`https://raw.githubusercontent.com/lsvg/Shadowrocketrules/refs/heads/main/<文件名>.list`
 4. 选上表里的策略，保存
-5. 规则从上往下匹配。`AppleAI` 要放在所有 Apple 规则前面。
+5. 规则从上往下匹配。`Apple_AI` 要放在所有 Apple 规则前面。
 
 ## 加规则的约定
 
