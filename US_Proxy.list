@@ -1,6 +1,6 @@
 # NAME: US Proxy
 # 用途：要美国 IP 的银行、物流、通信、交易所
-# 策略：USwest（美西节点）
+# 策略：US_west（美西节点）
 # Bank of America
 DOMAIN-SUFFIX,bankofamerica.com
 DOMAIN-SUFFIX,bofa.com
