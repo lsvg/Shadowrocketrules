@@ -25,7 +25,7 @@
 | [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | 不需要 | App 里配 |
 | [EU_Proxy](EU_Proxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 | App 里配 |
 | [Web3_Exchange](Web3_Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | 已写入 | App 里配 |
-| [Web3_US](Web3_US.list) | Coinbase、Kraken | US_Home | App 里配 | 已写入 | App 里配 |
+| [Web3_US](Web3_US.list) | Coinbase、Kraken、Binance.US | US_Home | App 里配 | 已写入 | App 里配 |
 | [Web3_Wallet](Web3_Wallet.list) | 钱包、换币、MetaMask | 日本节点 | App 里配 | 已写入 | App 里配 |
 
 每个文件开头都写了 NAME、用途和策略。
