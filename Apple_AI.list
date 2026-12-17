@@ -1,6 +1,6 @@
 # NAME: Apple AI
 # 用途：Apple 智能和 Siri 的云端请求，以及苹果的地区检测
-# 策略：美国节点。要放在 Apple 规则前面
+# 策略：HK_Proxy（香港节点）。要放在 Apple 规则前面
 # Siri
 DOMAIN,guzzoni.apple.com
 # Siri 建议、查询

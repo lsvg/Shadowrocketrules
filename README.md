@@ -7,6 +7,7 @@
 | 文件 | 用在哪 | 没匹配到的 |
 |---|---|---|
 | [DNS_CN.conf](DNS_CN.conf) | 大陆 | 代理 |
+| [DNS_CN_Web3.conf](DNS_CN_Web3.conf) | 大陆，加上 Web3 规则集 | 代理 |
 | [DNS_CNW.conf](DNS_CNW.conf) | 大陆（简版） | 代理 |
 | [DNS_HK.conf](DNS_HK.conf) | 香港 | 直连 |
 
@@ -14,18 +15,18 @@
 
 一个文件只放一类，按要走的节点分类。
 
-| 规则集 | 内容 | 策略 | CN 配置 | HK 配置 |
-|---|---|---|---|---|
-| [CustomDirect](CustomDirect.list) | 要直连的网站 | DIRECT | 已写入 | 不需要 |
-| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK_Proxy | 已写入 | 不需要 |
-| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | US_west | 已写入 | 已写入 |
-| [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 |
-| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | US_west | 已写入 | 不需要 |
-| [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | App 里配 |
-| [EU_Proxy](EU_Proxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 |
-| [Web3_Exchange](Web3_Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | App 里配 |
-| [Web3_US](Web3_US.list) | Coinbase、Kraken | US_Home | App 里配 | App 里配 |
-| [Web3_Wallet](Web3_Wallet.list) | 钱包、换币、MetaMask | 日本节点 | App 里配 | App 里配 |
+| 规则集 | 内容 | 策略 | CN 配置 | CN_Web3 配置 | HK 配置 |
+|---|---|---|---|---|---|
+| [CustomDirect](CustomDirect.list) | 要直连的网站 | DIRECT | 已写入 | 已写入 | 不需要 |
+| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK_Proxy | 已写入 | 已写入 | 不需要 |
+| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | US_west | 已写入 | 已写入 | 已写入 |
+| [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 | 已写入 |
+| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | HK_Proxy | 已写入 | 已写入 | 不需要 |
+| [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | 不需要 | App 里配 |
+| [EU_Proxy](EU_Proxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 | App 里配 |
+| [Web3_Exchange](Web3_Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | 已写入 | App 里配 |
+| [Web3_US](Web3_US.list) | Coinbase、Kraken | US_Home | App 里配 | 已写入 | App 里配 |
+| [Web3_Wallet](Web3_Wallet.list) | 钱包、换币、MetaMask | 日本节点 | App 里配 | 已写入 | App 里配 |
 
 每个文件开头都写了 NAME、用途和策略。
 
@@ -56,7 +57,7 @@
 
 先打开小火箭，再用 Safari 打开下面的页面：
 
-- Apple 地区：在大陆时打开 [这个页面](https://gspe1-ssl.ls.apple.com/pep/gcc)，显示 `US` 就对了。
+- Apple 地区：在大陆时打开 [这个页面](https://gspe1-ssl.ls.apple.com/pep/gcc)，显示 `HK` 就对了。
 - DNS 和 WebRTC 泄漏：打开 [ipleak.net](https://ipleak.net)，一个页面就能看两项。
   - 在大陆：最上面的 IP 应该是节点的 IP。DNS 一栏不应有阿里、腾讯或运营商。
   - 在香港：DNS 一栏应该只有 Cloudflare 和 Google。
