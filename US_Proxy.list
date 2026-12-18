@@ -44,5 +44,3 @@ DOMAIN-SUFFIX,us.hsbc.com
 DOMAIN-SUFFIX,hsbcusa.com
 # HSBC US App 的云服务（香港 App 用的是 vam-hk，不受影响）
 DOMAIN-SUFFIX,vam-us.cloud1.vv1865.com
-# Gemini Exchange
-DOMAIN-SUFFIX,gemini.com

@@ -13,3 +13,5 @@ DOMAIN-SUFFIX,krakenfutures.com
 DOMAIN-SUFFIX,payward.com
 # Binance.US（币安美国站，要美国 IP）
 DOMAIN-SUFFIX,binance.us
+# Gemini Exchange
+DOMAIN-SUFFIX,gemini.com
