@@ -10,6 +10,7 @@
 | [DNS_CN_Web3.conf](DNS_CN_Web3.conf) | 大陆，加上 Web3 规则集 | 代理 |
 | [DNS_CNW.conf](DNS_CNW.conf) | 大陆（简版） | 代理 |
 | [DNS_HK.conf](DNS_HK.conf) | 香港 | 直连 |
+| [DNS_ACP.conf](DNS_ACP.conf) | 电脑，配 Tailscale App 一起用 | 代理 |
 
 ## 分类规则集
 
@@ -17,15 +18,15 @@
 
 | 规则集 | 内容 | 策略 | CN 配置 | CN_Web3 配置 | HK 配置 |
 |---|---|---|---|---|---|
-| [CustomDirect](CustomDirect.list) | 要直连的网站 | DIRECT | 已写入 | 已写入 | 不需要 |
-| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK_Proxy | 已写入 | 已写入 | 不需要 |
-| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | US_west | 已写入 | 已写入 | 已写入 |
-| [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 已写入 | 已写入 |
-| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | HK_Proxy | 已写入 | 已写入 | 不需要 |
+| [CustomDirect](CustomDirect.list) | 要直连的网站 | DIRECT | 已写入 | 不需要 | 不需要 |
+| [HK_Proxy](HK_Proxy.list) | 香港银行 | HK_Proxy | 已写入 | 不需要 | 不需要 |
+| [US_Proxy](US_Proxy.list) | 美国银行、物流、通信 | US_WEST | 已写入 | 已写入 | 已写入 |
+| [US_home](US_home.list) | 要美国家宽 IP 的服务 | US_Home | 已写入 | 不需要 | 已写入 |
+| [Apple_AI](Apple_AI.list) | Apple 智能、Siri | HK_Proxy（CN_Web3 里走 PROXY） | 已写入 | 已写入 | 不需要 |
 | [CN_Proxy](CN_Proxy.list) | 回国：QQ 音乐、特斯拉 | CN_Home | 不需要 | 不需要 | App 里配 |
 | [EU_Proxy](EU_Proxy.list) | 欧洲银行、Bybit | 欧洲节点 | App 里配 | App 里配 | App 里配 |
 | [Web3_Exchange](Web3_Exchange.list) | OKX、币安、DEX | 日本节点 | App 里配 | 已写入 | App 里配 |
-| [Web3_US](Web3_US.list) | Coinbase、Kraken、Binance.US | US_Home | App 里配 | 已写入 | App 里配 |
+| [Web3_US](Web3_US.list) | Coinbase、Kraken、Binance.US | US_WEST | App 里配 | 已写入 | App 里配 |
 | [Web3_Wallet](Web3_Wallet.list) | 钱包、换币、MetaMask | 日本节点 | App 里配 | 已写入 | App 里配 |
 
 每个文件开头都写了 NAME、用途和策略。

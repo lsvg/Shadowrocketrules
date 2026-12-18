@@ -3,8 +3,8 @@
 # 策略：US_Home（美国家宽）
 # Talkatone - VoIP
 DOMAIN-SUFFIX,talkatone.com
-DOMAIN-SUFFIX,talkatoneapp.com
-# USCIS
+# USCIS（USCIS 账号用 Login.gov 登录）
 DOMAIN-SUFFIX,uscis.gov
+DOMAIN-SUFFIX,login.gov
 # Truth Social
 DOMAIN-SUFFIX,truthsocial.com

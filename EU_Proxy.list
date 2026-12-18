@@ -5,26 +5,26 @@
 DOMAIN-SUFFIX,n26.com
 DOMAIN-SUFFIX,n26.de
 DOMAIN-SUFFIX,n26.eu
-DOMAIN-SUFFIX,n26.com.br
 DOMAIN-SUFFIX,n26.co.uk
-DOMAIN-SUFFIX,n26bank.com
 DOMAIN-SUFFIX,tech26.de
+DOMAIN-SUFFIX,number26.de
 # iFAST Global Bank
 DOMAIN-SUFFIX,ifastgb.com
 DOMAIN-SUFFIX,ifastfinancial.com
 DOMAIN-SUFFIX,ifastnetwork.com
 DOMAIN-SUFFIX,fundsupermart.com
-DOMAIN-SUFFIX,ifastglobal.com
 DOMAIN-SUFFIX,ifastcorp.com
-DOMAIN-SUFFIX,ifastps.com
-DOMAIN-SUFFIX,ifastbank.com
 DOMAIN-SUFFIX,ifastglobalbank.com
 DOMAIN-SUFFIX,fsmone.com
+DOMAIN-SUFFIX,fsm.global
 DOMAIN-SUFFIX,bondsupermart.com
 # Bybit
 DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
 DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.org
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bytick.com
-DOMAIN-SUFFIX,bybitexchange.com
+DOMAIN-SUFFIX,bycsi.com
