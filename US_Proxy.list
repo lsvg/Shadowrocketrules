@@ -1,35 +1,31 @@
 # NAME: US Proxy
 # 用途：要美国 IP 的银行、物流、通信、交易所
-# 策略：US_west（美西节点）
+# 策略：US_WEST（美西节点）
 # Bank of America
 DOMAIN-SUFFIX,bankofamerica.com
 DOMAIN-SUFFIX,bofa.com
 DOMAIN-SUFFIX,bac-assets.com
+DOMAIN-SUFFIX,merrill.com
 DOMAIN-SUFFIX,merrilledge.com
 DOMAIN-SUFFIX,ml.com
 DOMAIN-SUFFIX,merrilllynch.com
 DOMAIN-SUFFIX,tt.omtrdc.net
+# 美银登录时的防机器人检查（Arkose Labs）
+DOMAIN-SUFFIX,boa-api.arkoselabs.com
 # Chase
 DOMAIN-SUFFIX,chase.com
 DOMAIN-SUFFIX,jpmorgan.com
 DOMAIN-SUFFIX,jpmorganchase.com
 DOMAIN-SUFFIX,jpmc.com
-DOMAIN-SUFFIX,chasebank.com
-DOMAIN-SUFFIX,chaseonline.com
-DOMAIN-SUFFIX,chase.io
-DOMAIN-SUFFIX,chasepayment.com
 DOMAIN-SUFFIX,chasepaymentech.com
 DOMAIN-SUFFIX,chasecdn.com
 DOMAIN-SUFFIX,chasebonus.com
 DOMAIN-SUFFIX,chaseoffers.com
-DOMAIN-SUFFIX,chasedigital.com
-DOMAIN-SUFFIX,chaseauto.com
-DOMAIN-SUFFIX,chasebusiness.com
-DOMAIN-SUFFIX,chasecareers.com
 # FedEx
 DOMAIN-SUFFIX,fedex.com
-# Xfinity
+# Xfinity（登录页的图片和文件在 comcast.com）
 DOMAIN-SUFFIX,xfinity.com
+DOMAIN-SUFFIX,comcast.com
 # Tello
 DOMAIN-SUFFIX,tello.com
 # Fidelity
@@ -39,9 +35,9 @@ DOMAIN-SUFFIX,fidelityinvestments.com
 DOMAIN-SUFFIX,fidelityrewards.com
 DOMAIN-SUFFIX,fil.com
 DOMAIN-SUFFIX,netbenefits.com
-DOMAIN-SUFFIX,fmr.com
 # Capital One
 DOMAIN-SUFFIX,capitalone.com
 DOMAIN-SUFFIX,capitalone360.com
+DOMAIN-SUFFIX,capitalonetravel.com
 # Gemini Exchange
 DOMAIN-SUFFIX,gemini.com

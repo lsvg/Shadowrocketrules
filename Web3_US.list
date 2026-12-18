@@ -1,6 +1,6 @@
 # NAME: Web3 US
 # 用途：美国的交易所
-# 策略：US_Home（美国家宽）
+# 策略：US_WEST（美西节点）
 # Coinbase Exchange
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,cbhq.net
