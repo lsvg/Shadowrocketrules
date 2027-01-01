@@ -66,6 +66,7 @@ iOS 上开启：小火箭 → 设置 → Tailscale → 启用，填认证密钥�
 - 只用加密 DNS（DoH），备用 DNS 也是加密的。
 - 走代理的网站，由代理服务器去解析。
 - `hijack-dns` 接管写死 `8.8.8.8` 等 DNS 的 App。
+- `allow-dns-all = false` 不让 HTTPS、TXT 等查询漏给阿里、腾讯（大陆配置）。开着时，电脑上用 `dig` 查 TXT、MX 会是空的。
 - `stun-response-ip` 防止网页通过 WebRTC 看到真实 IP。
 
 酒店、机场 Wi-Fi 要先登录时，先关小火箭，登录后再开。
