@@ -6,15 +6,31 @@
 
 | 文件 | 用在哪 | 没匹配到的 |
 |---|---|---|
-| [DNS_CN.conf](DNS_CN.conf) | 大陆 | 代理 |
+| [DNS_CN_iOS.conf](DNS_CN_iOS.conf) | 大陆，iPhone、iPad，用小火箭自带的 Tailscale | 代理 |
+| [DNS_CN_macOS.conf](DNS_CN_macOS.conf) | 大陆，Mac，配 Tailscale App 一起用 | 代理 |
 | [DNS_CN_Web3.conf](DNS_CN_Web3.conf) | 大陆，加上 Web3 规则集 | 代理 |
 | [DNS_CNW.conf](DNS_CNW.conf) | 大陆（简版） | 代理 |
 | [DNS_HK.conf](DNS_HK.conf) | 香港 | 直连 |
 | [DNS_ACP.conf](DNS_ACP.conf) | 电脑，配 Tailscale App 一起用 | 代理 |
 
+`DNS_CN_iOS.conf` 和 `DNS_CN_macOS.conf` 只有 Tailscale 的写法不同。改别的内容时，两个文件要一起改。
+
+## Tailscale
+
+`100.64.0.0/10` 是 Tailscale 设备的 IP 段，`*.ts.net` 是设备的名字。
+
+| 位置 | iOS | macOS |
+|---|---|---|
+| Tailscale | 小火箭自带的 | 官方 App |
+| `tun-excluded-routes` | 不能有这个 IP 段 | 不能有这个 IP 段 |
+| `skip-proxy` | 不用写 | 写上 IP 段和 `*.ts.net` |
+| `[Rule]` 最前面 | 走 `TAILSCALE` | 走 `DIRECT` |
+
+iOS 上开启：小火箭 → 设置 → Tailscale → 启用，填认证密钥。认证密钥不要写进这个仓库。
+
 ## 分类规则集
 
-一个文件只放一类，按要走的节点分类。
+一个文件只放一类，按要走的节点分类。下表的「CN 配置」指 `DNS_CN_iOS.conf` 和 `DNS_CN_macOS.conf`。
 
 | 规则集 | 内容 | 策略 | CN 配置 | CN_Web3 配置 | HK 配置 |
 |---|---|---|---|---|---|
